@@ -358,7 +358,7 @@ def dice(diceresult):
 		#animatedice()
 		table()
 	elif operating == "Darwin":
-		animateddice()
+		animatedice()
 		table()
 	else:
 		print("ERROR: Unknown Operating System!")
