@@ -270,7 +270,7 @@ def animatedice():
 
 #Function that rolls two dice
 def dice(diceresult):
-	global coloried
+	global colorized
 	#setup for hardway check
 	global hardway
 	hardway = 0
