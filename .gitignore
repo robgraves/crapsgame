@@ -5,3 +5,4 @@ data/save/config.p
 **/__pycache__
 __pycache__/
 *.py[cod]
+output.txt
